@@ -1,0 +1,44 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.example.*
+
+# JavaScript / frontend
+node_modules/
+dist/
+.vite/
+coverage/
+npm-debug.log*
+*.tsbuildinfo
+
+# Python / backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE, OS, generated artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.bin
+*.elf
+
+# Local database volumes and exports
+database/data/
+*.dump
+*.sql.gz
