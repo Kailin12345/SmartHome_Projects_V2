@@ -1,0 +1,1 @@
+"""SmartHome unified backend application."""

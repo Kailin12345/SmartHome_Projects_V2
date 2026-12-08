@@ -1,0 +1,58 @@
+"""Import module-owned SQLAlchemy models here for Alembic metadata discovery."""
+
+from app.models.auth import PasswordResetRequest, RefreshSession, Role, RolePermission, User, UserRole
+from app.models.smart_home import (
+    AutomationRule,
+    Device,
+    DeviceEvent,
+    DeviceSetting,
+    HomeMember,
+    HomeSite,
+    SensorReading,
+)
+from app.models.warehouse import (
+    Category,
+    Inventory,
+    InventoryTransaction,
+    Location,
+    Product,
+    ProductImage,
+    ProductNfcTag,
+    WarehouseNfcTag,
+    LocationNfcTag,
+    ProductSupplier,
+    Supplier,
+    SyncLog,
+    Warehouse,
+    WarehouseMember,
+)
+
+__all__ = [
+    "AutomationRule",
+    "Category",
+    "Device",
+    "DeviceEvent",
+    "DeviceSetting",
+    "HomeMember",
+    "HomeSite",
+    "Inventory",
+    "InventoryTransaction",
+    "Location",
+    "Product",
+    "ProductImage",
+    "ProductNfcTag",
+    "WarehouseNfcTag",
+    "LocationNfcTag",
+    "ProductSupplier",
+    "PasswordResetRequest",
+    "RefreshSession",
+    "Role",
+    "RolePermission",
+    "SensorReading",
+    "Supplier",
+    "SyncLog",
+    "User",
+    "UserRole",
+    "Warehouse",
+    "WarehouseMember",
+]
